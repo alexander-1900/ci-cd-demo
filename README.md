@@ -103,5 +103,4 @@ One last hiccup: when copying the updated workflow, every `- name:` line lost it
 
 - Always test the failure path. A CI pipeline isn't really tested until a broken commit proves it can block a deploy.
 - Expand the collapsed logs before guessing what went wrong.
-- Never paste live API tokens anywhere while troubleshooting; if it happens, revoke and rotate right away.
 - Pay attention to whether Cloudflare is creating a Worker or a Pages project—they look similar in the dashboard now, but Wrangler treats them differently.
